@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Products · Exaweft</title>
+  <meta name="description" content="Proving Ground and Footfall: Exaweft's tools for Unity 6 developers.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Exaweft">
+  <meta property="og:title" content="Products · Exaweft">
+  <meta property="og:description" content="Proving Ground and Footfall: Exaweft's tools for Unity 6 developers.">
+  <meta property="og:image" content="https://exaweft.github.io/assets/social-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Exaweft logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#101D2B">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><img src="assets/exaweft-logo.png" width="720" height="240" alt="Exaweft home"></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html" aria-current="page">Products</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap">
+      <h1>Products</h1>
+      <p class="lead">Two tools for Unity 6 developers. Both are submitted to the Unity Asset Store and waiting for approval.</p>
+
+      <section class="product" id="proving-ground" aria-labelledby="pg-title">
+        <h2 id="pg-title">Proving Ground</h2>
+        <p class="tagline">Tune your game while it runs. Keep the numbers. See which settings played best.</p>
+        <div class="product-grid">
+          <div>
+            <p>Tune gameplay values live with sliders, keep the numbers as presets, and record runs to compare which settings played best. For Unity 6, with no dependencies.</p>
+            <ul class="features">
+              <li><strong>Tune live.</strong> Put <code>[Tune]</code> on a field and it appears as a slider, toggle or option button while the game runs. Save the values as named presets and load them in one click.</li>
+              <li><strong>See what happened.</strong> Frame rate, frame times, memory and garbage collections, plus your own counters, timers and events.</li>
+              <li><strong>Compare runs.</strong> Each run is saved with the exact settings it started with. Compare runs side by side, with only the settings that differ.</li>
+              <li><strong>Safe to leave in.</strong> Off in release builds, on in the Editor and development builds. Full C# source and no dependencies beyond Unity's built-in modules.</li>
+            </ul>
+            <p class="facts">Unity 6000.0 or newer. Built-in, URP and HDRP. Tested on Windows (Editor and 64-bit players).</p>
+            <div class="actions">
+              <a class="button" href="https://exaweft.github.io/proving-ground/">Read the docs</a>
+              <span class="button soon">Coming soon to the Unity Asset Store</span>
+            </div>
+          </div>
+          <figure>
+            <img src="assets/proving-ground-screenshot.png" width="1920" height="1080" loading="lazy" alt="Proving Ground's tuning panel and diagnostics panel open over a kart racing game during a recorded run">
+            <figcaption>Tune values live with diagnostics alongside. Shown in Unity's Karting Microgame (not included).</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="product" id="footfall" aria-labelledby="ff-title">
+        <h2 id="ff-title">Footfall: Playtest Heatmaps</h2>
+        <p class="tagline">Recon for your levels: see where players walk, stall and die.</p>
+        <div class="product-grid">
+          <div>
+            <p>Record where playtesters move, die and trigger events, and see it drawn in your Scene View as markers, trails and a density heatmap. Local files, no server or account, for Unity 6.</p>
+            <ul class="features">
+              <li><strong>Record with one component and one line.</strong> Add Heatmap Recorder to the player, and call <code>Heatmaps.Record("death", position)</code> wherever something worth mapping happens.</li>
+              <li><strong>See it in the Scene View.</strong> Markers, each tester's trail, density heatmaps, counts by tag, and replay of a single session. Export a top-down PNG to share.</li>
+              <li><strong>Bring in every tester's sessions.</strong> Import a file or a whole folder, then filter by scene, build, tester, date and event.</li>
+              <li><strong>Safe to leave in.</strong> Off in release builds, with no server, account or network calls. 2D and 3D, with full C# source.</li>
+            </ul>
+            <p class="facts">Unity 6000.0 or newer. Built-in and URP. Tested in the Windows Editor.</p>
+            <div class="actions">
+              <a class="button" href="https://exaweft.github.io/footfall/">Read the docs</a>
+              <span class="button soon">Coming soon to the Unity Asset Store</span>
+            </div>
+          </div>
+          <figure>
+            <img src="assets/footfall-screenshot.png" width="1920" height="1080" loading="lazy" alt="Footfall drawing playtesters' trails and death markers over a demo level in the Unity Scene View">
+            <figcaption>Every tester's path and death, drawn over your level. Click a marker for its session, time and tags.</figcaption>
+          </figure>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul>
+        <li><a href="mailto:support@exaweft.com">support@exaweft.com</a></li>
+        <li><a href="https://exaweft.github.io/proving-ground/">Proving Ground docs</a></li>
+        <li><a href="https://exaweft.github.io/footfall/">Footfall docs</a></li>
+        <li><a href="contact.html#privacy">Privacy</a></li>
+      </ul>
+      <p>This site uses no cookies, analytics or tracking.</p>
+      <p>&copy; 2026 Exaweft</p>
+    </div>
+  </footer>
+</body>
+</html>
