@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Public pages on www.exaweft.com, including the two docs sites served from their own repositories. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.exaweft.com/</loc></url>
+  <url><loc>https://www.exaweft.com/products.html</loc></url>
+  <url><loc>https://www.exaweft.com/articles/</loc></url>
+  <url><loc>https://www.exaweft.com/articles/unity-playtest-settings-comparison.html</loc></url>
+  <url><loc>https://www.exaweft.com/games.html</loc></url>
+  <url><loc>https://www.exaweft.com/about.html</loc></url>
+  <url><loc>https://www.exaweft.com/contact.html</loc></url>
+  <url><loc>https://www.exaweft.com/privacy.html</loc></url>
+  <url><loc>https://www.exaweft.com/proving-ground/</loc></url>
+  <url><loc>https://www.exaweft.com/proving-ground/api.html</loc></url>
+  <url><loc>https://www.exaweft.com/proving-ground/changelog.html</loc></url>
+  <url><loc>https://www.exaweft.com/footfall/</loc></url>
+  <url><loc>https://www.exaweft.com/footfall/api.html</loc></url>
+  <url><loc>https://www.exaweft.com/footfall/changelog.html</loc></url>
+</urlset>

@@ -24,7 +24,7 @@ body {
   margin: 0;
   background: var(--paper);
   color: var(--text);
-  font: 400 1.0625rem/1.6 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font: 400 1.0625rem/1.6 "Segoe UI", system-ui, -apple-system, Roboto, "Helvetica Neue", Arial, sans-serif;
 }
 
 img { max-width: 100%; height: auto; display: block; }
@@ -32,7 +32,9 @@ code { font-family: ui-monospace, Consolas, "Cascadia Mono", monospace; font-siz
 
 a { color: var(--link); text-underline-offset: 0.15em; }
 a:hover { text-decoration-thickness: 2px; }
-a:focus-visible, .button:focus-visible { outline: 3px solid var(--mint); outline-offset: 2px; border-radius: 2px; }
+a:focus-visible, .button:focus-visible { outline: 3px solid var(--slate); outline-offset: 2px; border-radius: 2px; }
+
+.site-header a:focus-visible, .site-footer a:focus-visible { outline-color: var(--mint); }
 
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 1rem; z-index: 10; background: var(--paper); padding: 0.5rem 1rem; }
@@ -67,6 +69,9 @@ p, ul { margin: 0 0 1rem; }
 .hero .wrap { padding-top: 3rem; padding-bottom: 3rem; }
 .hero h1 { max-width: 40rem; }
 
+/* About and contact pointers at the foot of the home page: side by side when there's room. */
+.pointers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(17rem, 100%), 1fr)); gap: 0 1.5rem; margin-top: 0.5rem; }
+
 /* Product cards on the home page */
 .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr)); gap: 1.5rem; margin-top: 1.5rem; }
 .card { border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--paper); display: flex; flex-direction: column; }
@@ -76,9 +81,22 @@ p, ul { margin: 0 0 1rem; }
 .card-body p { margin: 0; }
 .card-body .more { margin-top: auto; padding-top: 0.5rem; font-weight: 600; }
 
-/* Products page */
-.product { border-top: 1px solid var(--line); padding-top: 2rem; margin-top: 2.5rem; }
-.product:first-of-type { border-top: 0; margin-top: 1rem; padding-top: 0; }
+/* A single product in a category: picture beside the text when there's room.
+   Shown at the artwork's own shape, because the usual 3:2 crop cuts off the top of it. */
+.card-wide img { aspect-ratio: 63 / 50; }
+@media (min-width: 40rem) {
+  .card-wide { flex-direction: row; }
+  .card-wide img { width: 45%; }
+  .card-wide .card-body { justify-content: center; }
+  .card-wide .more { margin-top: 0; }
+}
+/* Closing line under the last product. */
+.product + p { margin-top: 2rem; }
+/* How finished a product is, shown wherever an unreleased build appears. */
+.status { align-self: flex-start; display: table; font-size: 1rem; font-weight: 700; color: var(--navy); border: 2px solid var(--slate); border-radius: 4px; padding: 0.1rem 0.6rem; }
+
+/* Product pages: one .product section per product. */
+.product { border-top: 1px solid var(--line); padding-top: 2rem; margin-top: 2rem; }
 .product h2 { margin-top: 0; }
 .tagline { font-size: 1.2rem; font-weight: 600; color: var(--slate); }
 .product-grid { display: grid; gap: 1.75rem; grid-template-columns: 1fr; align-items: start; }
@@ -98,6 +116,9 @@ figcaption { font-size: 1rem; color: var(--muted); margin-top: 0.5rem; }
 }
 a.button { background: var(--navy); color: var(--mint); }
 a.button:hover { background: var(--slate); border-color: var(--slate); }
+/* Lower-emphasis action beside a main button. */
+a.button.secondary { background: var(--paper); color: var(--navy); }
+a.button.secondary:hover { background: var(--mist); border-color: var(--slate); }
 /* Store placeholder while a listing awaits approval: plain text styled as a button, not a link. */
 .button.soon { background: var(--mist); color: var(--muted); border: 2px dashed var(--muted); font-weight: 600; cursor: default; }
 

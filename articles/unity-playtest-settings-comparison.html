@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Compare Unity playtests without losing the settings behind each result · Exaweft</title>
+  <meta name="description" content="A practical Unity workflow for saving tuning presets, recording comparable playtest runs, and keeping build changes separate from gameplay changes.">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://www.exaweft.com/articles/unity-playtest-settings-comparison.html">
+  <meta property="og:site_name" content="Exaweft">
+  <meta property="og:title" content="Compare Unity playtests without losing the settings behind each result · Exaweft">
+  <meta property="og:description" content="A practical Unity workflow for saving tuning presets, recording comparable playtest runs, and keeping build changes separate from gameplay changes.">
+  <meta property="og:image" content="https://www.exaweft.com/assets/social-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Exaweft logo">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.exaweft.com/articles/unity-playtest-settings-comparison.html">
+  <meta name="theme-color" content="#101D2B">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href=".././"><img src="../assets/exaweft-logo.png" width="720" height="240" alt="Exaweft home"></a>
+      <nav class="site-nav" aria-label="Main">
+        <ul>
+          <li><a href=".././">Home</a></li>
+          <li><a href="../products.html">Developer Tools</a></li>
+          <li><a href="../games.html">Games</a></li>
+          <li><a href="../articles/">Articles</a></li>
+          <li><a href="../about.html">About</a></li>
+          <li><a href="../contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <article class="wrap prose" aria-label="Unity playtest comparison workflow">
+      <p><a href="./">Articles</a> / Playtesting workflow</p>
+        <h1>Compare Unity playtests without losing the settings behind each result</h1>
+        <p><em>By Exaweft, publisher of Proving Ground.</em></p>
+        <p>You finish a useful playtest, change a few values, and try again. The second attempt feels better, but which settings actually changed? Was the player faster, the enemies weaker, or the starting situation easier? Without a record of the setup, a good observation can become difficult to reproduce.</p>
+        <p>Unity's Inspector already lets you change many values during Play Mode. The harder problem is keeping those experiments organised, especially when testing a standalone build or comparing several attempts. A useful workflow separates choosing settings, playing a run, and reading the results.</p>
+        <h2 id="start-with-values-the-game-actually-reads">Start with values the game actually reads</h2>
+        <p>A live control only helps if gameplay uses the value after it changes. A movement speed read every frame can respond immediately. A health value copied into an enemy when it spawns will usually affect future enemies instead. A value copied into a physics component at start-up may need a change handler to update that component.</p>
+        <p>Choose a small set of meaningful controls first. Give each a sensible range and a clear label. Describe when its effect becomes visible. “Health for new enemies” tells a tester more than a generic “difficulty” slider whose behaviour is unclear.</p>
+        <h2 id="save-the-setup-before-the-run">Save the setup before the run</h2>
+        <p>Name a baseline preset and save an alternative separately. Load the chosen preset before recording the attempt. If you tune throughout the run, its outcome represents several setups, which makes a simple comparison harder to interpret.</p>
+        <p>Saving a runtime preset is also different from changing your project's defaults. In Proving Ground, presets are local JSON files. Play Mode changes do not automatically rewrite scenes or prefabs, and tuned ScriptableObject fields are restored when Play Mode ends. Copy the values you decide to keep into the appropriate project data deliberately.</p>
+        <h2 id="measure-something-connected-to-the-question">Measure something connected to the question</h2>
+        <p>If you are comparing movement settings, completion time alone might reward a fast but frustrating setup. Count falls or missed jumps as well. For an encounter, useful measures might include hits taken, duration and remaining resources. Decide what each measure means before examining the result.</p>
+        <p>Proving Ground exposes supported registered values through an in-game panel. Its counters, timers and events let your code record those outcomes, while frame and memory summaries provide additional context. These summaries can flag something worth investigating; use Unity's detailed profiling tools to investigate the cause of a performance problem.</p>
+        <h2 id="keep-conditions-comparable">Keep conditions comparable</h2>
+        <p>Repeat the same starting situation under each preset. For a scripted test, reset the level and control the random seed where appropriate. Tag equivalent rounds as pairs so you can inspect each round's difference rather than relying only on an overall average. The game supplies that repeatability; a recording tool cannot infer it from matching labels.</p>
+        <p>Keep builds separate too. A code or content change can affect the result independently of the tuning values. Proving Ground 1.3.0 can split comparisons by build, starting settings or individual run. Its Editor code fingerprint does not cover prefab or other content changes, so use an explicit build tag for those.</p>
+        <h2 id="read-the-result-as-evidence">Read the result as evidence</h2>
+        <p>Start with repeated runs, inspect their ranges, and investigate outliers. If a faster setup also produces more mistakes, that trade-off is a design decision. A small sample does not establish statistical significance, and the comparison does not choose the best design for you.</p>
+        <p><strong>Tune. Save. Compare.</strong> The goal is a repeatable conversation between settings and observation: save the setup, record the attempt, and keep enough context to explain the result. The included Basics sample demonstrates that workflow. See the <a href="/proving-ground/">Proving Ground guide</a> for setup steps, tested environments and limitations.</p>
+        <p>For a spatial question—where players died, which route they took, or where an event became more frequent—<a href="/footfall/">Footfall</a> adds local session recording and Scene View heatmaps. It works independently of Proving Ground. Use each view to inspect evidence, then decide what to test next.</p>
+      <h2 id="explore-the-tools">Explore the tools</h2>
+      <p><a href="../products.html#proving-ground">Proving Ground product overview</a> · <a href="/proving-ground/">Guide</a> · <a href="https://assetstore.unity.com/packages/tools/utilities/proving-ground-431690" target="_blank" rel="noopener noreferrer">Unity Asset Store</a></p>
+      <p><a href="../products.html#footfall">Footfall product overview</a> · <a href="/footfall/">Guide</a> · <a href="https://assetstore.unity.com/packages/tools/utilities/footfall-playtest-heatmaps-by-exaweft-433938" target="_blank" rel="noopener noreferrer">Unity Asset Store</a></p>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <ul>
+        <li><a href="mailto:support@exaweft.com">support@exaweft.com</a></li>
+        <li><a href="/proving-ground/">Proving Ground docs</a></li>
+        <li><a href="/footfall/">Footfall docs</a></li>
+        <li><a href="../privacy.html">Privacy</a></li>
+      </ul>
+      <p>This site uses no cookies, analytics or tracking.</p>
+      <p>&copy; 2026 Exaweft</p>
+    </div>
+  </footer>
+</body>
+</html>

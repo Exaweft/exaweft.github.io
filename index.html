@@ -3,32 +3,67 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Exaweft: games, tools, AI and software</title>
-  <meta name="description" content="Exaweft is an independent studio in Australia making games, tools, AI and software, starting with Proving Ground and Footfall for Unity 6.">
+  <title>Exaweft: Unity developer tools and games</title>
+  <meta name="description" content="Exaweft makes practical software and creative digital experiences, independently in Australia: Proving Ground and Footfall for Unity 6, and the early build of Alien Invaders.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.exaweft.com/">
   <meta property="og:site_name" content="Exaweft">
-  <meta property="og:title" content="Exaweft: games, tools, AI and software">
-  <meta property="og:description" content="Independent studio in Australia making games, tools, AI and software, starting with Proving Ground and Footfall for Unity 6.">
+  <meta property="og:title" content="Exaweft: Unity developer tools and games">
+  <meta property="og:description" content="Exaweft makes practical software and creative digital experiences, independently in Australia: Proving Ground and Footfall for Unity 6, and the early build of Alien Invaders.">
   <meta property="og:image" content="https://www.exaweft.com/assets/social-1200x630.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Exaweft logo">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.exaweft.com/">
   <meta name="theme-color" content="#101D2B">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <!-- Structured data for search engines. Keep it matching the visible text on this page. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://www.exaweft.com/#organization",
+        "name": "Exaweft",
+        "url": "https://www.exaweft.com/",
+        "logo": "https://www.exaweft.com/assets/exaweft-logo.png",
+        "email": "support@exaweft.com",
+        "description": "Practical software and creative digital experiences, independently developed in Australia.",
+        "sameAs": [
+          "https://exaweft.itch.io/",
+          "https://www.reddit.com/user/Exaweft/"
+        ]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://www.exaweft.com/#website",
+        "name": "Exaweft",
+        "url": "https://www.exaweft.com/",
+        "publisher": {
+          "@id": "https://www.exaweft.com/#organization"
+        },
+        "inLanguage": "en"
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/exaweft-logo.png" width="720" height="240" alt="Exaweft home"></a>
+      <a class="brand" href="./"><img src="assets/exaweft-logo.png" width="720" height="240" alt="Exaweft home"></a>
       <nav class="site-nav" aria-label="Main">
         <ul>
-          <li><a href="index.html" aria-current="page">Home</a></li>
-          <li><a href="products.html">Products</a></li>
+          <li><a href="./" aria-current="page">Home</a></li>
+          <li><a href="products.html">Developer Tools</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="articles/">Articles</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -37,20 +72,29 @@
   </header>
 
   <main id="main">
+    <!-- Introduction: who Exaweft is, with the two main routes into the site. -->
     <section class="hero">
       <div class="wrap">
-        <h1>Games, tools, AI and software, made independently in Australia.</h1>
-        <p class="lead">Exaweft's first releases are two tools for Unity 6 developers: one for tuning and testing gameplay while it runs, one for seeing where playtesters go.</p>
+        <h1>Practical software and creative digital experiences.</h1>
+        <p class="lead">Exaweft makes tools for Unity developers, and games. Independently developed in Australia.</p>
+        <div class="actions">
+          <a class="button" href="products.html">See the developer tools</a>
+          <a class="button secondary" href="games.html">See the game</a>
+        </div>
       </div>
     </section>
 
     <div class="wrap">
-      <h2>Products</h2>
+      <!-- One section per public product category, one card per product. Add a category only when it has a product
+           the owner has approved for the public; never mention unannounced work, here or in the metadata. -->
+      <h2>Developer tools</h2>
+      <p>Two tools for Unity 6, with full C# source and documentation.</p>
       <div class="cards">
         <article class="card">
           <img src="assets/proving-ground-card.png" width="420" height="280" alt="Proving Ground artwork: tuning sliders feeding a bar chart">
           <div class="card-body">
             <h3>Proving Ground</h3>
+            <p class="tagline">Tune. Save. Compare.</p>
             <p>Tune gameplay values live with sliders, keep the numbers as presets, and record runs to compare which settings played best. For Unity 6.</p>
             <a class="more" href="products.html#proving-ground">About Proving Ground</a>
           </div>
@@ -59,14 +103,40 @@
           <img src="assets/footfall-card.png" width="420" height="280" alt="Footfall artwork: footprints walking into a heatmap">
           <div class="card-body">
             <h3>Footfall: Playtest Heatmaps</h3>
+            <p class="tagline">See where playtest problems happen.</p>
             <p>Record where playtesters move, die and trigger events, and see it drawn in your Scene View as markers, trails and a density heatmap. For Unity 6.</p>
             <a class="more" href="products.html#footfall">About Footfall</a>
           </div>
         </article>
       </div>
 
-      <h2>Get in touch</h2>
-      <p>Questions about a product, or just want to say hello? <a href="contact.html">Contact Exaweft</a>.</p>
+      <h2>Games</h2>
+      <article class="card card-wide">
+        <img src="assets/alien-invaders-cover.png" width="630" height="500" loading="lazy" alt="Alien Invaders artwork: a small fighter firing up at a large armoured carrier">
+        <div class="card-body">
+          <h3>Alien Invaders</h3>
+          <p class="status">Early playable development build</p>
+          <p>A vertical arcade shooter where every hit you take is one you could see coming. Free to download for Windows.</p>
+          <a class="more" href="games.html#alien-invaders">About Alien Invaders</a>
+        </div>
+      </article>
+
+      <section aria-labelledby="articles-title">
+        <h2 id="articles-title">From settings to playtest evidence</h2>
+        <p><a href="articles/unity-playtest-settings-comparison.html">Compare Unity playtests without losing the settings behind each result</a>. Save the setup, record comparable runs, and inspect the results.</p>
+      </section>
+
+      <!-- Company and support: short pointers to the pages that hold the detail. -->
+      <div class="pointers">
+        <section>
+          <h2>About Exaweft</h2>
+          <p>Exaweft is independent and based in Australia. <a href="about.html">Read more about Exaweft</a>.</p>
+        </section>
+        <section>
+          <h2>Contact and support</h2>
+          <p>Questions about a product, or just want to say hello? <a href="contact.html">Contact and support details</a>.</p>
+        </section>
+      </div>
     </div>
   </main>
 
@@ -76,7 +146,7 @@
         <li><a href="mailto:support@exaweft.com">support@exaweft.com</a></li>
         <li><a href="/proving-ground/">Proving Ground docs</a></li>
         <li><a href="/footfall/">Footfall docs</a></li>
-        <li><a href="contact.html#privacy">Privacy</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
       </ul>
       <p>This site uses no cookies, analytics or tracking.</p>
       <p>&copy; 2026 Exaweft</p>

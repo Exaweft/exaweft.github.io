@@ -3,32 +3,95 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Products · Exaweft</title>
-  <meta name="description" content="Proving Ground and Footfall: Exaweft's tools for Unity 6 developers.">
+  <title>Unity developer tools: Proving Ground and Footfall · Exaweft</title>
+  <meta name="description" content="Two tools for Unity 6: Proving Ground for live gameplay tuning and run comparison, and Footfall for playtest heatmaps in the Scene View.">
   <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.exaweft.com/products.html">
   <meta property="og:site_name" content="Exaweft">
-  <meta property="og:title" content="Products · Exaweft">
-  <meta property="og:description" content="Proving Ground and Footfall: Exaweft's tools for Unity 6 developers.">
+  <meta property="og:title" content="Unity developer tools: Proving Ground and Footfall · Exaweft">
+  <meta property="og:description" content="Two tools for Unity 6: Proving Ground for live gameplay tuning and run comparison, and Footfall for playtest heatmaps in the Scene View.">
   <meta property="og:image" content="https://www.exaweft.com/assets/social-1200x630.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Exaweft logo">
   <meta name="twitter:card" content="summary_large_image">
+  <link rel="canonical" href="https://www.exaweft.com/products.html">
   <meta name="theme-color" content="#101D2B">
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <link rel="stylesheet" href="styles.css">
+  <!-- Structured data for search engines. Keep it matching the visible text on this page. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.exaweft.com/products.html#proving-ground",
+        "name": "Proving Ground",
+        "softwareVersion": "1.3.0",
+        "description": "Tune gameplay values live with sliders, keep the numbers as presets, and record runs to compare which settings played best.",
+        "url": "https://www.exaweft.com/products.html#proving-ground",
+        "image": "https://www.exaweft.com/assets/proving-ground-screenshot.png",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows",
+        "softwareRequirements": "Unity 6000.0 or newer",
+        "softwareHelp": {
+          "@type": "CreativeWork",
+          "url": "https://www.exaweft.com/proving-ground/"
+        },
+        "sameAs": [
+          "https://assetstore.unity.com/packages/tools/utilities/proving-ground-431690",
+          "https://exaweft.itch.io/proving-ground"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.exaweft.com/#organization",
+          "name": "Exaweft",
+          "url": "https://www.exaweft.com/"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "@id": "https://www.exaweft.com/products.html#footfall",
+        "name": "Footfall: Playtest Heatmaps",
+        "softwareVersion": "1.1.0",
+        "description": "Record where playtesters move, die and trigger events, and see it drawn in your Scene View as markers, trails and a density heatmap.",
+        "url": "https://www.exaweft.com/products.html#footfall",
+        "image": "https://www.exaweft.com/assets/footfall-screenshot.png",
+        "applicationCategory": "DeveloperApplication",
+        "operatingSystem": "Windows",
+        "softwareRequirements": "Unity 6000.0 or newer",
+        "softwareHelp": {
+          "@type": "CreativeWork",
+          "url": "https://www.exaweft.com/footfall/"
+        },
+        "sameAs": [
+          "https://assetstore.unity.com/packages/tools/utilities/footfall-playtest-heatmaps-by-exaweft-433938"
+        ],
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://www.exaweft.com/#organization",
+          "name": "Exaweft",
+          "url": "https://www.exaweft.com/"
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap">
-      <a class="brand" href="index.html"><img src="assets/exaweft-logo.png" width="720" height="240" alt="Exaweft home"></a>
+      <a class="brand" href="./"><img src="assets/exaweft-logo.png" width="720" height="240" alt="Exaweft home"></a>
       <nav class="site-nav" aria-label="Main">
         <ul>
-          <li><a href="index.html">Home</a></li>
-          <li><a href="products.html" aria-current="page">Products</a></li>
+          <li><a href="./">Home</a></li>
+          <li><a href="products.html" aria-current="page">Developer Tools</a></li>
+          <li><a href="games.html">Games</a></li>
+          <li><a href="articles/">Articles</a></li>
           <li><a href="about.html">About</a></li>
           <li><a href="contact.html">Contact</a></li>
         </ul>
@@ -38,25 +101,28 @@
 
   <main id="main">
     <div class="wrap">
-      <h1>Products</h1>
-      <p class="lead">Two tools for Unity 6 developers. Both are available on the Unity Asset Store.</p>
+      <!-- This page keeps its original address because store pages and other sites may link to it.
+           Each product is a .product section; keep the existing ids, which are published links. -->
+      <h1>Developer tools</h1>
+      <p class="lead">Two independent purchases for Unity 6 developers, with complementary capabilities. Neither product requires the other. Both are on the Unity Asset Store, and Proving Ground is also on itch.io.</p>
 
       <section class="product" id="proving-ground" aria-labelledby="pg-title">
         <h2 id="pg-title">Proving Ground</h2>
-        <p class="tagline">Tune your game while it runs. Keep the numbers. See which settings played best.</p>
+        <p class="tagline">Tune. Save. Compare.</p>
         <div class="product-grid">
           <div>
             <p>Tune gameplay values live with sliders, keep the numbers as presets, and record runs to compare which settings played best. For Unity 6, with no dependencies.</p>
             <ul class="features">
-              <li><strong>Tune live.</strong> Put <code>[Tune]</code> on a field and it appears as a slider, toggle or option button while the game runs. Save the values as named presets and load them in one click.</li>
+              <li><strong>Tune live.</strong> Put <code>[Tune]</code> on a supported field and register its object to expose a slider, toggle or option button while the game runs. Save the values as named presets and load them in one click.</li>
               <li><strong>See what happened.</strong> Frame rate, frame times, memory and garbage collections, plus your own counters, timers and events.</li>
-              <li><strong>Compare runs.</strong> Each run is saved with the exact settings it started with. Compare runs side by side, with only the settings that differ.</li>
+              <li><strong>Compare runs.</strong> Each run is saved with the exact settings it started with. Compare recorded runs side by side, inspect paired comparisons, and split comparisons by Build, Settings or Run.</li>
               <li><strong>Safe to leave in.</strong> Off in release builds, on in the Editor and development builds. Full C# source and no dependencies beyond Unity's built-in modules.</li>
             </ul>
-            <p class="facts">Unity 6000.0 or newer. Built-in, URP and HDRP. Tested on Windows (Editor and 64-bit players).</p>
+            <p class="facts">Proving Ground 1.3.0. Unity 6000.0 or newer. Built-in, URP and HDRP. Tested on Windows (Editor and 64-bit players). See the guide for tested versions and limitations.</p>
             <div class="actions">
               <a class="button" href="/proving-ground/">Read the docs</a>
-              <a class="button" href="https://assetstore.unity.com/packages/tools/utilities/proving-ground-431690">Get it on the Unity Asset Store</a>
+              <a class="button" href="https://assetstore.unity.com/packages/tools/utilities/proving-ground-431690" target="_blank" rel="noopener noreferrer">Get it on the Unity Asset Store</a>
+              <a class="button secondary" href="https://exaweft.itch.io/proving-ground" target="_blank" rel="noopener noreferrer">Get it on itch.io</a>
             </div>
           </div>
           <figure>
@@ -68,20 +134,21 @@
 
       <section class="product" id="footfall" aria-labelledby="ff-title">
         <h2 id="ff-title">Footfall: Playtest Heatmaps</h2>
-        <p class="tagline">Recon for your levels: see where players walk, stall and die.</p>
+        <p class="tagline">See where playtest problems happen.</p>
         <div class="product-grid">
           <div>
-            <p>Record where playtesters move, die and trigger events, and see it drawn in your Scene View as markers, trails and a density heatmap. Local files, no server or account, for Unity 6.</p>
+            <p>Record where playtesters move, die and trigger events, and see it drawn in your Scene View as markers, trails and a density heatmap. Local files, no server or account, for Unity 6. Drawing and session replay are Editor-only.</p>
             <ul class="features">
               <li><strong>Record with one component and one line.</strong> Add Heatmap Recorder to the player, and call <code>Heatmaps.Record("death", position)</code> wherever something worth mapping happens.</li>
               <li><strong>See it in the Scene View.</strong> Markers, each tester's trail, density heatmaps, counts by tag, and replay of a single session. Export a top-down PNG to share.</li>
               <li><strong>Bring in every tester's sessions.</strong> Import a file or a whole folder, then filter by scene, build, tester, date and event.</li>
+              <li><strong>Compare two groups.</strong> Group by Build, Tester, Date or Tag and compare event or movement density rates per play. Red shows a rise in group B; blue shows a fall. These are recorded averages, not a statistical significance test.</li>
               <li><strong>Safe to leave in.</strong> Off in release builds, with no server, account or network calls. 2D and 3D, with full C# source.</li>
             </ul>
-            <p class="facts">Unity 6000.0 or newer. Built-in and URP. Tested in the Windows Editor.</p>
+            <p class="facts">Footfall 1.1.0. Unity 6000.0 or newer. Built-in, URP and HDRP (HDRP 17.5 on Unity 6000.5.9f1). Tested on Windows: Editor drawing and Editor/player recording.</p>
             <div class="actions">
               <a class="button" href="/footfall/">Read the docs</a>
-              <a class="button" href="https://assetstore.unity.com/packages/tools/utilities/footfall-playtest-heatmaps-by-exaweft-433938">Get it on the Unity Asset Store</a>
+              <a class="button" href="https://assetstore.unity.com/packages/tools/utilities/footfall-playtest-heatmaps-by-exaweft-433938" target="_blank" rel="noopener noreferrer">Get it on the Unity Asset Store</a>
             </div>
           </div>
           <figure>
@@ -89,6 +156,11 @@
             <figcaption>Every tester's path and death, drawn over your level. Click a marker for its session, time and tags.</figcaption>
           </figure>
         </div>
+      </section>
+
+      <section aria-labelledby="workflow-title">
+        <h2 id="workflow-title">A practical playtesting workflow</h2>
+        <p>Keep the setup behind each result, then inspect where problems happen. <a href="articles/unity-playtest-settings-comparison.html">Compare Unity playtests without losing the settings behind each result</a> explains a workflow with <a href="#proving-ground">Proving Ground</a> and the complementary spatial view from <a href="#footfall">Footfall</a>. Each product works independently.</p>
       </section>
     </div>
   </main>
@@ -99,7 +171,7 @@
         <li><a href="mailto:support@exaweft.com">support@exaweft.com</a></li>
         <li><a href="/proving-ground/">Proving Ground docs</a></li>
         <li><a href="/footfall/">Footfall docs</a></li>
-        <li><a href="contact.html#privacy">Privacy</a></li>
+        <li><a href="privacy.html">Privacy</a></li>
       </ul>
       <p>This site uses no cookies, analytics or tracking.</p>
       <p>&copy; 2026 Exaweft</p>
